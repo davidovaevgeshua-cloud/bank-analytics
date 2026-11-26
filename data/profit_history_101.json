@@ -2045,6 +2045,68 @@
      "debit_itogo": 184247166.0
     }
    }
+  },
+  "102026": {
+   "date": "2026-11-01",
+   "n_banks": 347,
+   "sector": {
+    "credit_itogo": 331834209512.0,
+    "debit_itogo": 328044135282.0
+   },
+   "banks": {
+    "1481": {
+     "credit_itogo": 235867110379.0,
+     "debit_itogo": 234197437380.0
+    },
+    "1000": {
+     "credit_itogo": 41188219472.0,
+     "debit_itogo": 40774393843.0
+    },
+    "1326": {
+     "credit_itogo": 9523853491.0,
+     "debit_itogo": 9244979541.0
+    },
+    "354": {
+     "credit_itogo": 8302226197.0,
+     "debit_itogo": 8152225754.0
+    },
+    "2673": {
+     "credit_itogo": 2699855319.0,
+     "debit_itogo": 2539315118.0
+    },
+    "841": {
+     "credit_itogo": 256382403.0,
+     "debit_itogo": 148872110.0
+    },
+    "963": {
+     "credit_itogo": 1687518847.0,
+     "debit_itogo": 1587500730.0
+    },
+    "2312": {
+     "credit_itogo": 1083239228.0,
+     "debit_itogo": 989596245.0
+    },
+    "3292": {
+     "credit_itogo": 7323861778.0,
+     "debit_itogo": 7250957484.0
+    },
+    "3349": {
+     "credit_itogo": 1919483522.0,
+     "debit_itogo": 1843974479.0
+    },
+    "1978": {
+     "credit_itogo": 2260566123.0,
+     "debit_itogo": 2239156622.0
+    },
+    "3027": {
+     "credit_itogo": 184394556.0,
+     "debit_itogo": 172085327.0
+    },
+    "3542": {
+     "credit_itogo": 251034503.0,
+     "debit_itogo": 214475616.0
+    }
+   }
   }
  }
 }
